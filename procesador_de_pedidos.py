@@ -17,3 +17,17 @@ pedidos = [
     {'id_pedido': 'A010', 'cliente': 'Valeria',
         'total': 55.00, 'estado': 'entregado'}
 ]
+pedidos_pendientes = 0
+# for pedido in range(0, len(pedidos)):
+#     if pedidos[pedido]["estado"] == "pendiente":
+#         print(f"El pedido {pedidos[pedido]["id_pedido"]} debe ser preparado")
+#         pedidos_pendientes += 1
+#     elif pedidos[pedido]["estado"] == "enviado":
+#         print(f"El pedido {pedidos[pedido]["id_pedido"]} está en camino")
+for pedido in pedidos:
+    if pedido["estado"] == "pendiente":
+        print(f"El pedido {pedido["id_pedido"]} debe ser preparado")
+        pedidos_pendientes += 1
+    elif pedido["estado"] == "enviado":
+        print(f"El pedido {pedido["id_pedido"]} está en camino")
+print(f"La cantidad de pedidos pendientes es: {pedidos_pendientes}")
